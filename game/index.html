@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tide &amp; Ember — Duel of the Four Courts</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <section id="title-screen" class="overlay">
+    <div class="title-inner">
+      <div class="crest" aria-hidden="true"><span class="crest-ember"></span><span class="crest-tide"></span><span class="crest-thorn"></span><span class="crest-star"></span></div>
+      <h1>TIDE <span class="amp">&amp;</span> EMBER</h1>
+      <p class="subtitle">DUEL OF THE FOUR COURTS</p>
+      <p class="tagline">Summon the courts. Spend your mana wisely.<br>Break the Warden's twenty hearts before yours fall.</p>
+      <div class="court-row" id="court-row"></div>
+      <button id="start-btn" class="big-btn">⚔&nbsp; Begin the Duel</button>
+      <p class="howto">Click a card to play it · click your creature, then a target, to attack<br>
+      Keys <b>1–7</b> pick a hand card · <b>Enter</b> play · <b>E</b> end turn · <b>R</b> restart</p>
+    </div>
+  </section>
+
+  <section id="table" hidden>
+    <header id="enemy-bar" class="hero-bar enemy"></header>
+    <div id="enemy-board" class="board-row"></div>
+    <div id="midline">
+      <div id="turn-banner">Your turn</div>
+      <div id="log" aria-live="polite"></div>
+      <button id="end-turn" class="big-btn small">End Turn ⏵</button>
+    </div>
+    <div id="player-board" class="board-row"></div>
+    <footer id="player-bar" class="hero-bar player"></footer>
+    <div id="hand"></div>
+  </section>
+
+  <section id="end-screen" class="overlay" hidden>
+    <div class="title-inner">
+      <div id="end-emblem">♛</div>
+      <h1 id="end-title">VICTORY</h1>
+      <p id="end-text" class="tagline"></p>
+      <div id="end-stats" class="end-stats"></div>
+      <button id="again-btn" class="big-btn">↻&nbsp; Duel Again</button>
+    </div>
+  </section>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
